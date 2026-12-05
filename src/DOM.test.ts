@@ -18,3 +18,4 @@ describe('Работа с DOM', () => {
         expect(replaceNodes()).toMatchSnapshot();
     });
 });
+/*йоу*/
